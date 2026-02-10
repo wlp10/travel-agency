@@ -1,0 +1,319 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Mulish", sans-serif;
+}
+
+/* Shared Section */
+
+.container {
+    max-width: 1170px;
+    margin: 0 auto;
+}
+
+.section-heading {
+    font-size: 40px;
+    margin: 0;
+    padding-bottom: 25px;
+    font-weight: 800;
+    text-align: center;
+    display: block;
+}
+
+
+
+
+
+/* navbar section */
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 50px;
+    cursor: pointer;
+}
+
+.logo {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+}
+
+.logo-text h1 {
+    font-size: 2.5rem;
+    font-weight: 900;
+}
+
+.logo-text>h1>span {
+    color: #FF5400;
+}
+
+.menu ul {
+    display: flex;
+    list-style: none;
+    gap: 3rem;
+}
+
+.hamburger-menu {
+    display: none;
+}
+
+.home {
+    color: #FF5400;
+    font-weight: 900;
+}
+
+.menu ul li a {
+    text-decoration: none;
+    color: rgba(66, 66, 71, 1);
+    font-size: 1.15rem;
+}
+
+
+/* hero-section */
+#hero-container {
+    border-radius: 8px;
+    background: linear-gradient(rgba(0, 0, 0, 0.459), rgba(255, 0, 0, 0.227)), url('/Images/Group\ 13\ \(1\)\ \(1\).png');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    min-height: 500px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 3rem;
+    justify-content: center;
+    padding: ;
+}
+
+.hero-heading {
+    font-size: 3rem;
+    color: white;
+    font-weight: 800;
+    text-align: center;
+    padding-bottom: 2.4rem;
+    margin: 0;
+    padding: 0;
+}
+
+.hero-description {
+    max-width: 42.5rem;
+    text-align: center;
+    margin: 0 auto;
+    color: white;
+    font-weight: 200;
+    line-height: 1.8rem;
+}
+
+.hero-form {
+    background-color: rgba(255, 255, 255, 0.358);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 1.5rem;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+.hero-form form {
+    display: flex;
+    gap: 1.5rem;
+}
+
+.hero-form>form input[type="text"]::placeholder {
+    color: rgba(19, 19, 24, 0.5);
+}
+
+.hero-form>form input[type="text"],
+.hero-form>form select {
+    padding: 16px;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    width: 176px;
+    font-size: 1rem;
+    color: rgba(19, 19, 24, 0.5);
+}
+
+.hero-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 16px;
+    outline: none;
+    border: none;
+    border-radius: 8px;
+    width: 176px;
+    color: white;
+    background-color: #FF5400;
+    gap: 8px;
+    font-size: 1rem;
+    font-weight: 300;
+}
+
+
+/* Destination section */
+#destination {
+    margin-top: 100px;
+    margin-bottom: 300px;
+}
+
+
+.destination-description {
+    max-width: 645px;
+    text-align: center;
+    margin: 0 auto;
+    color: rgba(19, 19, 24, 0.7);
+}
+
+#place-box {
+    margin-top: 48px;
+    display: grid;
+    gap: 30px;
+    grid-template-areas:
+        "place-card-1 place-card-1  place-card-1  place-card-1    place-card-2 place-card-2 place-card-2 place-card-2"
+        "place-card-3 place-card-3 place-card-4  place-card-4    place-card-4  place-card-4 place-card-5 place-card-5"
+        "place-card-6 place-card-6 place-card-6  place-card-7    place-card-7   place-card-7  place-card-7 place-card-7";
+}
+
+
+
+.place-card-1 {
+    background: url(/Images/Rectangle\ 5.png);
+    grid-area: place-card-1;
+}
+
+.place-card-2 {
+    background: url(/Images/Rectangle\ 8.png);
+    grid-area: place-card-2;
+}
+
+.place-card-3 {
+    background: url(/Images/Rectangle\ 6.png);
+    grid-area: place-card-3;
+}
+
+.place-card-4 {
+    grid-area: place-card-4;
+    background: url(/Images/Rectangle\ 7.png);
+}
+
+.place-card-5 {
+    grid-area: place-card-5;
+    background: url(/Images/Rectangle\ 9.png);
+}
+
+.place-card-6 {
+    grid-area: place-card-6;
+    background: url(/Images/Rectangle\ 11.png);
+}
+
+.place-card-7 {
+    grid-area: place-card-7;
+    background: url(/Images/Rectangle\ 10.png);
+}
+
+.place-card {
+    background-repeat: no-repeat;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-position: center;
+    background-size: cover;
+    height: 300px;
+    border-radius: 8px;
+    font-size: 1.8rem;
+}
+
+
+
+
+
+@media screen and (max-width:576px) {
+    .container {
+        width: 95%;
+    }
+
+    .logo-text h1 {
+        font-size: 1.9rem;
+    }
+
+    .menu {
+        display: none;
+    }
+
+    .hamburger-menu {
+        display: block;
+        font-size: 1.5rem;
+    }
+
+    #hero-container {
+        gap: 20px;
+        min-height: 480px;
+    }
+
+
+    .hero-heading {
+        font-size: 1.8rem;
+    }
+
+    .hero-description {
+        max-width: 350px;
+    }
+
+    .hero-form {
+        flex-direction: column;
+        width: 90%;
+    }
+
+    .hero-form form {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        align-items: center;
+    }
+
+    .hero-form>form input[type="text"] {
+        width: 250px;
+    }
+
+    .hero-form>form select {
+        width: 280px;
+    }
+
+    .hero-btn {
+        width: 280px;
+    }
+
+
+    #destination {
+        margin-top: 30px;
+    }
+
+    #place-box {
+        gap: 16px;
+        margin-top: 20px;
+        grid-template-areas:
+            "place-card-1"
+            "place-card-2"
+            "place-card-3"
+            "place-card-4"
+            "place-card-5"
+            "place-card-6"
+            "place-card-7"
+        ;
+    }
+
+    .section-heading {
+        font-size: 1.9rem;
+        padding-bottom: 8px;
+    }
+
+    .place-card {
+        height: 176px;
+    }
+
+}
